@@ -1,4 +1,4 @@
-:: [Backlog](https://github.com/alexded/ALFA/issues/2)   
+:: [Backlog : Result Table](https://github.com/alexded/ALFA/issues/2)   
 
 -----
 - [ ] :: Результат факторного анализа представляется в виде таблицы
